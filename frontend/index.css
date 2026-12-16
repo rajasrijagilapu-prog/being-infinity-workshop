@@ -28,3 +28,23 @@
 .card button:hover{
     background-color:chocolate;
 }
+
+.navbar{
+    border: 2px solid black;
+    padding: 15px;
+    text-align: center;
+    background-color: burlywood;
+}
+
+.navbar a{
+    padding: 15px;
+    text-decoration: none;
+    color: black;
+}
+
+.navbar a:hover{
+    color:darkmagenta;
+}
+body{
+    margin: 0px;
+}
