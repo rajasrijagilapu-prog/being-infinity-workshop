@@ -3,6 +3,6 @@ var app = express();
 var port = process.env.PORT || 8000;
 app.use(express.static("frontend"));
 app.listen(port, function() {
-    console.log("server is running on port: https://localhost:"+port
+    console.log("server is running on port: http://localhost:"+port
     );
 })
